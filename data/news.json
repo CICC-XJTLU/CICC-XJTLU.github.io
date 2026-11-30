@@ -46,6 +46,22 @@
       "doi": "10.3390/sym18111888"
     },
     {
+      "id": "bb02a81672ad41dd",
+      "date": "2026-11",
+      "date_precision": "month",
+      "title": "Bidirectional temporal modeling and higher-order hypergraph relation constraints for multimodal sentiment analysis",
+      "title_en": "Bidirectional temporal modeling and higher-order hypergraph relation constraints for multimodal sentiment analysis",
+      "desc": "陈扬斌、潘昱杉的研究成果发表于 Knowledge-Based Systems。",
+      "desc_en": "Research by Yangbin Chen, Yushan Pan, published in Knowledge-Based Systems.",
+      "link": "https://doi.org/10.1016/j.knosys.2026.117326",
+      "members": [
+        "Yangbin Chen",
+        "Yushan Pan"
+      ],
+      "date_source": "ORCID publication-date",
+      "doi": "10.1016/j.knosys.2026.117326"
+    },
+    {
       "id": "4be57ea804ea080f",
       "date": "2026-10-24",
       "date_precision": "day",
@@ -128,8 +144,8 @@
     }
   ],
   "meta": {
-    "window_start": "2026-08-29",
-    "window_end": "2026-11-29",
-    "updated_at": "2026-11-29"
+    "window_start": "2026-08-30",
+    "window_end": "2026-11-30",
+    "updated_at": "2026-11-30"
   }
 }

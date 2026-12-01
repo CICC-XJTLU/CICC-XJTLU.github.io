@@ -144,8 +144,8 @@
     }
   ],
   "meta": {
-    "window_start": "2026-08-30",
-    "window_end": "2026-11-30",
-    "updated_at": "2026-11-30"
+    "window_start": "2026-09-01",
+    "window_end": "2026-12-01",
+    "updated_at": "2026-12-01"
   }
 }

@@ -126,6 +126,40 @@
       "doi": "10.1007/s10489-026-07522-5"
     },
     {
+      "id": "86d1a26a367156b6",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "TCaN: Temporal Calibration Network for Dynamic Multimodal Sentiment Analysis With Adaptive Modality Fusion",
+      "title_en": "TCaN: Temporal Calibration Network for Dynamic Multimodal Sentiment Analysis With Adaptive Modality Fusion",
+      "desc": "贺晓江、潘昱杉、许志杰的研究成果发表于 IEEE Transactions on Affective Computing。",
+      "desc_en": "Research by Xiaojiang He, Yushan Pan, Zhijie Xu, published in IEEE Transactions on Affective Computing.",
+      "link": "https://doi.org/10.1109/taffc.2026.3726067",
+      "members": [
+        "Xiaojiang He",
+        "Yushan Pan",
+        "Zhijie Xu"
+      ],
+      "date_source": "ORCID publication-date",
+      "doi": "10.1109/taffc.2026.3726067"
+    },
+    {
+      "id": "aaf7e599fbb4dea0",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for Multimodal Sentiment Analysis",
+      "title_en": "Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for Multimodal Sentiment Analysis",
+      "desc": "王懿鸿、潘昱杉、许志杰的研究成果发表于 IEEE Transactions on Affective Computing。",
+      "desc_en": "Research by Yihong Wang, Yushan Pan, Zhijie Xu, published in IEEE Transactions on Affective Computing.",
+      "link": "https://doi.org/10.1109/taffc.2026.3726054",
+      "members": [
+        "Yihong Wang",
+        "Yushan Pan",
+        "Zhijie Xu"
+      ],
+      "date_source": "ORCID publication-date",
+      "doi": "10.1109/taffc.2026.3726054"
+    },
+    {
       "id": "97c71d2354e13dd7",
       "date": "2026-10",
       "date_precision": "month",
@@ -144,8 +178,8 @@
     }
   ],
   "meta": {
-    "window_start": "2026-09-01",
-    "window_end": "2026-12-01",
-    "updated_at": "2026-12-01"
+    "window_start": "2026-09-02",
+    "window_end": "2026-12-02",
+    "updated_at": "2026-12-02"
   }
 }

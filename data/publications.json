@@ -401,6 +401,83 @@
       "tags": []
     },
     {
+      "id": "86d1a26a367156b6",
+      "title": "TCaN: Temporal Calibration Network for Dynamic Multimodal Sentiment Analysis With Adaptive Modality Fusion",
+      "title_en": "TCaN: Temporal Calibration Network for Dynamic Multimodal Sentiment Analysis With Adaptive Modality Fusion",
+      "authors": "Yuxuan Hu, Yushan Pan, Xiaojiang He, Xinfei Guo, Hao Wang, Kaiwei Wang, Yanlong Cao, Zhijie Xu",
+      "authors_en": "Yuxuan Hu, Yushan Pan, Xiaojiang He, Xinfei Guo, Hao Wang, Kaiwei Wang, Yanlong Cao, Zhijie Xu",
+      "journal": "IEEE Transactions on Affective Computing",
+      "year": 2026,
+      "date": "2026-10",
+      "date_precision": "month",
+      "date_source": "ORCID publication-date",
+      "type": "journal",
+      "doi": "10.1109/taffc.2026.3726067",
+      "news_eligible": true,
+      "date_conflict": false,
+      "member_authors": [
+        "Xiaojiang He",
+        "Yushan Pan",
+        "Zhijie Xu"
+      ],
+      "member_ids": [
+        "xiaojiang-he",
+        "yushan-pan",
+        "zhijie-xu"
+      ],
+      "source_urls": [
+        "https://api.crossref.org/works/10.1109%2Ftaffc.2026.3726067",
+        "https://pub.orcid.org/v3.0/0000-0002-0524-5926/work/235146280"
+      ],
+      "links": [
+        {
+          "type": "doi",
+          "url": "https://doi.org/10.1109/taffc.2026.3726067"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "aaf7e599fbb4dea0",
+      "title": "Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for Multimodal Sentiment Analysis",
+      "title_en": "Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for Multimodal Sentiment Analysis",
+      "authors": "Minghui Zhu, Yushan Pan, Zuhe Li, Yihong Wang, Di Wu, Kaiwei Wang, Zhijie Xu",
+      "authors_en": "Minghui Zhu, Yushan Pan, Zuhe Li, Yihong Wang, Di Wu, Kaiwei Wang, Zhijie Xu",
+      "journal": "IEEE Transactions on Affective Computing",
+      "year": 2026,
+      "date": "2026-10",
+      "date_precision": "month",
+      "date_source": "ORCID publication-date",
+      "type": "journal",
+      "doi": "10.1109/taffc.2026.3726054",
+      "news_eligible": true,
+      "date_conflict": false,
+      "member_authors": [
+        "Yihong Wang",
+        "Yushan Pan",
+        "Zhijie Xu"
+      ],
+      "member_ids": [
+        "yihong-wang",
+        "yushan-pan",
+        "zhijie-xu"
+      ],
+      "source_urls": [
+        "https://api.crossref.org/works/10.1109%2Ftaffc.2026.3726054",
+        "https://api.crossref.org/works/10.1109/taffc.2026.3726054",
+        "https://doi.org/10.1109/taffc.2026.3726054",
+        "https://pub.orcid.org/v3.0/0000-0002-0524-5926/work/224525760",
+        "https://pub.orcid.org/v3.0/0000-0002-0524-5926/works"
+      ],
+      "links": [
+        {
+          "type": "doi",
+          "url": "https://doi.org/10.1109/taffc.2026.3726054"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "97c71d2354e13dd7",
       "title": "A text-guided cross-hierarchical fusion and multi-task learning framework for multimodal sentiment analysis",
       "title_en": "A text-guided cross-hierarchical fusion and multi-task learning framework for multimodal sentiment analysis",
@@ -1664,46 +1741,6 @@
         {
           "type": "doi",
           "url": "https://doi.org/10.1109/lsp.2026.3695797"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "aaf7e599fbb4dea0",
-      "title": "Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for Multimodal Sentiment Analysis",
-      "title_en": "Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for Multimodal Sentiment Analysis",
-      "authors": "Minghui Zhu, Yushan Pan, Zuhe Li, Yihong Wang, Di Wu, Kaiwei Wang, Zhijie Xu",
-      "authors_en": "Minghui Zhu, Yushan Pan, Zuhe Li, Yihong Wang, Di Wu, Kaiwei Wang, Zhijie Xu",
-      "journal": "IEEE Transactions on Affective Computing",
-      "year": 2026,
-      "date": "2026",
-      "date_precision": "year",
-      "date_source": "Crossref published-print",
-      "type": "journal",
-      "doi": "10.1109/taffc.2026.3726054",
-      "news_eligible": true,
-      "date_conflict": false,
-      "member_authors": [
-        "Yihong Wang",
-        "Yushan Pan",
-        "Zhijie Xu"
-      ],
-      "member_ids": [
-        "yihong-wang",
-        "yushan-pan",
-        "zhijie-xu"
-      ],
-      "source_urls": [
-        "https://api.crossref.org/works/10.1109%2Ftaffc.2026.3726054",
-        "https://api.crossref.org/works/10.1109/taffc.2026.3726054",
-        "https://doi.org/10.1109/taffc.2026.3726054",
-        "https://pub.orcid.org/v3.0/0000-0002-0524-5926/work/224525760",
-        "https://pub.orcid.org/v3.0/0000-0002-0524-5926/works"
-      ],
-      "links": [
-        {
-          "type": "doi",
-          "url": "https://doi.org/10.1109/taffc.2026.3726054"
         }
       ],
       "tags": []
@@ -13655,8 +13692,8 @@
   "awards": [],
   "transfers": [],
   "meta": {
-    "updated_at": "2026-12-01",
-    "paper_count": 385,
+    "updated_at": "2026-12-02",
+    "paper_count": 386,
     "member_count": 14,
     "sources": [
       "ORCID",

@@ -89,6 +89,40 @@
       ]
     },
     {
+      "id": "166286950751d77b",
+      "title": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
+      "title_en": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
+      "authors": "Shu Liu, Luo Zheng, Jiaheng Wang, Yushan Pan",
+      "authors_en": "Shu Liu, Luo Zheng, Jiaheng Wang, Yushan Pan",
+      "journal": "ACM Transactions on Intelligent Systems and Technology",
+      "year": 2026,
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "date_source": "Crossref published-online",
+      "type": "journal",
+      "doi": "10.1145/3856803",
+      "news_eligible": true,
+      "date_conflict": false,
+      "member_authors": [
+        "Yushan Pan"
+      ],
+      "member_ids": [
+        "yushan-pan"
+      ],
+      "source_urls": [
+        "https://api.crossref.org/works/10.1145%2F3856803",
+        "https://api.crossref.org/works/10.1145/3856803",
+        "https://doi.org/10.1145/3856803"
+      ],
+      "links": [
+        {
+          "type": "doi",
+          "url": "https://doi.org/10.1145/3856803"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "9057d110c7b5dc51",
       "title": "RelFACT: Reliable and Fast Aging-Aware Cell-to-Path Timing Analysis with Fine-Grained Transistor Stress Modeling",
       "title_en": "RelFACT: Reliable and Fast Aging-Aware Cell-to-Path Timing Analysis with Fine-Grained Transistor Stress Modeling",
@@ -320,40 +354,6 @@
         {
           "type": "doi",
           "url": "https://doi.org/10.1007/s42486-026-00251-1"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "166286950751d77b",
-      "title": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
-      "title_en": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
-      "authors": "Shu Liu, Luo Zheng, Jiaheng Wang, Yushan Pan",
-      "authors_en": "Shu Liu, Luo Zheng, Jiaheng Wang, Yushan Pan",
-      "journal": "ACM Transactions on Intelligent Systems and Technology",
-      "year": 2026,
-      "date": "2026-10-06",
-      "date_precision": "day",
-      "date_source": "Crossref published-online",
-      "type": "journal",
-      "doi": "10.1145/3856803",
-      "news_eligible": true,
-      "date_conflict": false,
-      "member_authors": [
-        "Yushan Pan"
-      ],
-      "member_ids": [
-        "yushan-pan"
-      ],
-      "source_urls": [
-        "https://api.crossref.org/works/10.1145%2F3856803",
-        "https://api.crossref.org/works/10.1145/3856803",
-        "https://doi.org/10.1145/3856803"
-      ],
-      "links": [
-        {
-          "type": "doi",
-          "url": "https://doi.org/10.1145/3856803"
         }
       ],
       "tags": []
@@ -13692,7 +13692,7 @@
   "awards": [],
   "transfers": [],
   "meta": {
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-04",
     "paper_count": 386,
     "member_count": 14,
     "sources": [

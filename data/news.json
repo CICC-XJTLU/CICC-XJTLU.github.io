@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "166286950751d77b",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "title": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
+      "title_en": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
+      "desc": "潘昱杉的研究成果发表于 ACM Transactions on Intelligent Systems and Technology。",
+      "desc_en": "Research by Yushan Pan, published in ACM Transactions on Intelligent Systems and Technology.",
+      "link": "https://doi.org/10.1145/3856803",
+      "members": [
+        "Yushan Pan"
+      ],
+      "date_source": "Crossref published-online",
+      "doi": "10.1145/3856803"
+    },
+    {
       "id": "9057d110c7b5dc51",
       "date": "2026-11-27",
       "date_precision": "day",
@@ -92,21 +107,6 @@
       "doi": "10.1007/s42486-026-00251-1"
     },
     {
-      "id": "166286950751d77b",
-      "date": "2026-10-06",
-      "date_precision": "day",
-      "title": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
-      "title_en": "SE-Former: Skeleton-Enhanced Learning Framework for 3D Human Motion Prediction",
-      "desc": "潘昱杉的研究成果发表于 ACM Transactions on Intelligent Systems and Technology。",
-      "desc_en": "Research by Yushan Pan, published in ACM Transactions on Intelligent Systems and Technology.",
-      "link": "https://doi.org/10.1145/3856803",
-      "members": [
-        "Yushan Pan"
-      ],
-      "date_source": "Crossref published-online",
-      "doi": "10.1145/3856803"
-    },
-    {
       "id": "cdab7af27c5c98a1",
       "date": "2026-10-03",
       "date_precision": "day",
@@ -178,8 +178,8 @@
     }
   ],
   "meta": {
-    "window_start": "2026-09-03",
-    "window_end": "2026-12-03",
-    "updated_at": "2026-12-03"
+    "window_start": "2026-09-04",
+    "window_end": "2026-12-04",
+    "updated_at": "2026-12-04"
   }
 }

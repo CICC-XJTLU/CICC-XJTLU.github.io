@@ -1,6 +1,43 @@
 {
   "papers": [
     {
+      "id": "9e1848f16698d93b",
+      "title": "MetaphorCBM: Autonomous concept bottleneck construction via multimodal sparse dictionary fusion",
+      "title_en": "MetaphorCBM: Autonomous concept bottleneck construction via multimodal sparse dictionary fusion",
+      "authors": "Boxuan Zhu, Qiao Yuan, Weizhi Huang, Martin Gairing, Yushan Pan, Sheng-Uei Guan, Wei Wang",
+      "authors_en": "Boxuan Zhu, Qiao Yuan, Weizhi Huang, Martin Gairing, Yushan Pan, Sheng-Uei Guan, Wei Wang",
+      "journal": "Information Fusion",
+      "year": 2027,
+      "date": "2027-05",
+      "date_precision": "month",
+      "date_source": "Crossref published-print",
+      "type": "journal",
+      "doi": "10.1016/j.inffus.2026.105053",
+      "news_eligible": true,
+      "date_conflict": false,
+      "member_authors": [
+        "Yushan Pan"
+      ],
+      "member_ids": [
+        "yushan-pan"
+      ],
+      "source_urls": [
+        "https://api.crossref.org/works/10.1016%2Fj.inffus.2026.105053"
+      ],
+      "links": [
+        {
+          "type": "doi",
+          "url": "https://doi.org/10.1016/j.inffus.2026.105053"
+        }
+      ],
+      "tags": [
+        {
+          "text": "后续卷期：2027-05",
+          "text_en": "Scheduled issue: 2027-05"
+        }
+      ]
+    },
+    {
       "id": "744c037a1f1a40cf",
       "title": "QDRF: Quantized and distilled robust fusion for incomplete data in multimodal sentiment analysis",
       "title_en": "QDRF: Quantized and distilled robust fusion for incomplete data in multimodal sentiment analysis",
@@ -13692,8 +13729,8 @@
   "awards": [],
   "transfers": [],
   "meta": {
-    "updated_at": "2026-12-11",
-    "paper_count": 386,
+    "updated_at": "2026-12-12",
+    "paper_count": 387,
     "member_count": 14,
     "sources": [
       "ORCID",
@@ -13703,8 +13740,8 @@
     ],
     "coverage": {
       "mode": "daily",
-      "source_successes": 12,
-      "source_error_count": 0,
+      "source_successes": 11,
+      "source_error_count": 1,
       "pending_metadata_count": 0
     }
   }

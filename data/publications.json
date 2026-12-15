@@ -38,6 +38,49 @@
       ]
     },
     {
+      "id": "9afa5e36f95314a7",
+      "title": "QEGF: A Quantum-Inspired Geometric and Energy-Based Fusion Framework for Multimodal Sentiment Analysis",
+      "title_en": "QEGF: A Quantum-Inspired Geometric and Energy-Based Fusion Framework for Multimodal Sentiment Analysis",
+      "authors": "Yuxuan Hu, Yushan Pan, Minghui Zhu, Xiaojiang He, Nan Xiang, Qi Huang, Ruizhi Ning, Yanlong Cao, Zhijie Xu",
+      "authors_en": "Yuxuan Hu, Yushan Pan, Minghui Zhu, Xiaojiang He, Nan Xiang, Qi Huang, Ruizhi Ning, Yanlong Cao, Zhijie Xu",
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2027,
+      "date": "2027-01",
+      "date_precision": "month",
+      "date_source": "Crossref published-print",
+      "type": "journal",
+      "doi": "10.1109/tpami.2026.3746701",
+      "news_eligible": true,
+      "date_conflict": false,
+      "member_authors": [
+        "Nan Xiang",
+        "Xiaojiang He",
+        "Yushan Pan",
+        "Zhijie Xu"
+      ],
+      "member_ids": [
+        "nan-xiang",
+        "xiaojiang-he",
+        "yushan-pan",
+        "zhijie-xu"
+      ],
+      "source_urls": [
+        "https://api.crossref.org/works/10.1109%2Ftpami.2026.3746701"
+      ],
+      "links": [
+        {
+          "type": "doi",
+          "url": "https://doi.org/10.1109/tpami.2026.3746701"
+        }
+      ],
+      "tags": [
+        {
+          "text": "后续卷期：2027-01",
+          "text_en": "Scheduled issue: 2027-01"
+        }
+      ]
+    },
+    {
       "id": "744c037a1f1a40cf",
       "title": "QDRF: Quantized and distilled robust fusion for incomplete data in multimodal sentiment analysis",
       "title_en": "QDRF: Quantized and distilled robust fusion for incomplete data in multimodal sentiment analysis",
@@ -13729,8 +13772,8 @@
   "awards": [],
   "transfers": [],
   "meta": {
-    "updated_at": "2026-12-14",
-    "paper_count": 387,
+    "updated_at": "2026-12-15",
+    "paper_count": 388,
     "member_count": 14,
     "sources": [
       "ORCID",

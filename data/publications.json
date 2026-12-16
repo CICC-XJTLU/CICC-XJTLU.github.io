@@ -65,7 +65,9 @@
         "zhijie-xu"
       ],
       "source_urls": [
-        "https://api.crossref.org/works/10.1109%2Ftpami.2026.3746701"
+        "https://api.crossref.org/works/10.1109%2Ftpami.2026.3746701",
+        "https://pub.orcid.org/v3.0/0000-0002-0524-5926/work/236742744",
+        "https://pub.orcid.org/v3.0/0000-0003-4028-2287/work/236729923"
       ],
       "links": [
         {
@@ -13772,7 +13774,7 @@
   "awards": [],
   "transfers": [],
   "meta": {
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-16",
     "paper_count": 388,
     "member_count": 14,
     "sources": [
